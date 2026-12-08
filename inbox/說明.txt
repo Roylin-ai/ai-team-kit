@@ -1,0 +1,3 @@
+前台把需求寫成 UTF-8 文字檔放在這裡，再執行：
+python dispatch.py send --file inbox/檔名.txt
+（--file 只收這個資料夾裡的檔案）

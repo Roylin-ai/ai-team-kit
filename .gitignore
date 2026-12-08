@@ -1,0 +1,7 @@
+jobs/
+work/
+inbox/*
+!inbox/說明.txt
+__pycache__/
+*.pyc
+.env

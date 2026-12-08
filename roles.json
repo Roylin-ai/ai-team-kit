@@ -1,0 +1,12 @@
+{
+  "說明": "給前台（Grok 等手機聊天機器人）看的分工表：收到需求時照這張表決定自己處理還是派給 Claude、要不要加 --review。dispatch.py 本身不讀這個檔。",
+  "roles": [
+    {"work": "查資料、問答、提醒、行程", "who": "前台自己處理", "review": false},
+    {"work": "文案、貼文、腳本", "who": "前台自己處理", "review": false},
+    {"work": "寫程式、改程式、自動化", "who": "Claude", "review": true},
+    {"work": "影片、音樂、圖片成品", "who": "Claude", "review": false},
+    {"work": "上架、發佈（先備妥，等確認碼）", "who": "Claude", "review": false},
+    {"work": "大量生圖、換風格", "who": "Antigravity（由 Claude 呼叫）", "review": false},
+    {"work": "程式、上線前、重要文件的審查", "who": "Codex（加 --review）", "review": true}
+  ]
+}
